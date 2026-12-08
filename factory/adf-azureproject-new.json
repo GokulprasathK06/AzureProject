@@ -1,0 +1,16 @@
+{
+	"name": "adf-azureproject-new",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "697e221c-cee9-45f5-8949-dc275f564f4e",
+		"tenantId": "f4473eae-c874-42e1-9c1b-5e36181b95e5"
+	}
+}
